@@ -1,0 +1,15 @@
+{
+  "name": "frame-fit-mockups",
+  "owner": {
+    "name": "Frame Fit Mockups",
+    "url": "https://framefitmockups.com"
+  },
+  "plugins": [
+    {
+      "name": "frame-fit-mockups",
+      "source": "./plugins/frame-fit-mockups",
+      "description": "Exact-art framed mockups for Etsy wall-art sellers."
+    }
+  ],
+  "description": "Frame Fit Mockups: put your exact painting into framed-print mockups for Etsy listings, right in Claude."
+}

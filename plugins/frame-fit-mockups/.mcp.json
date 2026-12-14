@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "frame-fit-mockups": {
+      "type": "http",
+      "url": "https://framefitmockups.com/mcp"
+    }
+  }
+}
