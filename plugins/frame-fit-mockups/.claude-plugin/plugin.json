@@ -1,9 +1,11 @@
 {
   "name": "frame-fit-mockups",
-  "version": "3.4.0",
-  "description": "Put your exact artwork into realistic framed-print mockups for Etsy listings, right in Claude. Built-in frame scenes or your own frame photos; your painting is never redrawn.",
+  "version": "3.4.1",
+  "description": "Your exact painting in framed-print mockups for Etsy listings. Can delete your own uploads and frames, and gives you a Stripe link if you choose to buy full access.",
   "author": {
-    "name": "Frame Fit Mockups"
+    "name": "Frame Fit Mockups",
+    "email": "Mimis.Brunnrr@proton.me",
+    "url": "https://framefitmockups.com"
   },
   "homepage": "https://framefitmockups.com",
   "license": "Proprietary",
@@ -14,5 +16,6 @@
     "frame",
     "printable",
     "listing photos"
-  ]
+  ],
+  "repository": "https://github.com/Daemosthene/frame-fit-mockups"
 }
